@@ -35,7 +35,7 @@ charart photo.png --profile settings.json -o art.txt
 Inputs: PNG, JPEG, BMP, PNM, WebP, GIF, and videos supported by FFmpeg.
 Outputs: text, ANSI, HTML, Lua, and JSONL, selected by the output extension or `--format`.
 Use `--frames 1` when exporting a GIF or video to HTML or Lua.
-Width defaults to the terminal width. Height, scale, cell aspect ratio, threshold, background,
+Width defaults to the terminal width (80 columns if it cannot be detected, capped at 4096) only when neither `--width` nor `--height` is given. Height, scale, cell aspect ratio, threshold, background,
 color quantization, dithering, brightness, contrast, and gamma are configurable. See `--help` for details.
 
 ## Library
